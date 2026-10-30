@@ -1,0 +1,2 @@
+Application TUI screenshots
+
