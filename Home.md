@@ -43,3 +43,7 @@ This allows users to interact with MongoDB or Amazon DocumentDB without manually
 - F8 JS script execution: run a `.js` file through `mongosh`, with optional placeholder expansion using `<input:nome_var>`.
 - Execution backend switching: choose between local Mongo tools and Docker.
 - Configuration helpers: language selection, guided setup, automatic install, and Docker image prefetch.
+
+
+[TUI Screenshots](https://github.com/christianpadovano/Mongo-Army-Knife-/wiki/screenshots)
+
